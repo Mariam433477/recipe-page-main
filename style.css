@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+body {
+  background-color: hsl(32, 100%, 89%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   font-family: "Young Serif", serif;
+  font-style: normal;
+}
+.parent {
+    overflow:visible;
+   background-color: hsl(0, 0%, 100%);
+  width: 550px;
+  /* height: 80%; */
+  border-radius: 20px;
+  text-align: center;
+  padding: 0px 25px;
+}
+#mainImg {
+  width: 100%;
+  height: 250px;
+  background-size: contain;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.para {
+  font-size: 30px;
+  margin-bottom: 0;
+}
+.marginDiv {
+  text-align: start;
+}
+.bg {
+  color: hsl(30, 10%, 34%);
+  font-size: 12px;
+  text-align: justify;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+}
+.roseDiv {
+  background-color: hsl(330, 100%, 98%);
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+  margin-top: 25px;
+}
+.roseDiv #rosepara {
+  color: hsl(332, 51%, 32%);
+  font-weight: 700;
+}
+
+.roseDiv ul li {
+  color: hsl(30, 10%, 34%);
+  font-size: 14px;
+  padding: 8px;
+  list-style-position: outside;
+}
+.roseDiv ul li::marker {
+  color: hsl(332, 51%, 32%);
+  font-size: 10px;
+}
+
+.ingredients {
+  color: hsl(30, 10%, 34%);
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+}
+.parentIngredients #brownpara {
+  color: hsl(14, 45%, 36%);
+  font-size: 25px;
+  margin-bottom: 0px;
+}
+
+.parentIngredients ul li {
+  font-size: 12px;
+  font-weight: 400;
+  padding: 5px 10px;
+  list-style-position: outside;
+}
+.parentIngredients ul li::marker {
+  color: hsl(14, 45%, 36%);
+  font-size: 10px;
+}
+.parentInstructions #brownpara {
+  color: hsl(14, 45%, 36%);
+  font-size: 25px;
+  margin-bottom: 0px;
+}
+.parentInstructions ol li {
+  font-size: 13px;
+  font-weight: 400;
+  padding: 5px 10px;
+  list-style-position: outside;
+}
+
+.parentInstructions ol li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+  font-size: 14px;
+}
+.parentNutrition #brownpara {
+  color: hsl(14, 45%, 36%);
+  font-size: 25px;
+  margin-bottom: 0px;
+}
+table {
+  width: 100%;
+  margin-bottom: 50px;
+}
+.nutrition td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.nutrition td:nth-child(1) {
+  color: hsl(30, 10%, 34%);
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+}
+.nutrition td:nth-child(2) {
+  color: hsl(14, 45%, 36%);
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+}
